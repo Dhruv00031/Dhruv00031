@@ -1,3 +1,4 @@
+
 <!-- ========================= HEADER ========================= -->
 
 <h1 align="center">Hi 👋, I'm Dhruv Bharadwaj</h1>
@@ -117,8 +118,7 @@
 
 # 🏆 Achievements
 
-- Solved **500+ DSA problems** on LeetCode and coding platforms
-- Strong understanding of Trees, Graphs, DP, Recursion & Problem Solving
+- Solved **400+ DSA problems** on LeetCode and coding platforms
 
 ---
 
@@ -134,6 +134,21 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhruv00031&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+# 🐍 GitHub Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Dhruv00031/Dhruv00031/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Dhruv00031/Dhruv00031/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Dhruv00031/Dhruv00031/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
